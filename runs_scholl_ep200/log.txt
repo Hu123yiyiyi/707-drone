@@ -1,0 +1,2 @@
+exp_number,trial_num,sitename,anno_method,man_or_auto,split_method,model,apply_filters,inp_key,num_epochs,learning_rate,batch_size,num_workers,train_prop,test_prop,valid_prop,data_dim,sequence_length,ndvi_filter,mpsi_filter,test_site,pt_ckpt,remove_taxa,test_ova
+1,1,RMNP,scholl,auto,tree,DL,T,pca,200,0.0005,64,10,0.6,0.2,0.2,4,16,0.2,0.03,,,,0.553903341293335

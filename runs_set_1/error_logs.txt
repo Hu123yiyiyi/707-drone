@@ -1,0 +1,14 @@
+Error running exp: 1 trial: 1
+must be real number, not str
+Error running exp: 1 trial: 1
+must be real number, not str
+Error running exp: 1 trial: 1
+must be real number, not str
+Error running exp: 1 trial: 1
+Neither `tensorboard` nor `tensorboardX` is available. Try `pip install`ing either.
+Requirement 'tensorboardX' not met. HINT: Try running `pip install -U 'tensorboardX'`
+Requirement 'tensorboard' not met. HINT: Try running `pip install -U 'tensorboard'`
+Error running exp: 1 trial: 1
+join() argument must be str, bytes, or os.PathLike object, not 'int'
+Error running exp: 1 trial: 1
+must be real number, not str

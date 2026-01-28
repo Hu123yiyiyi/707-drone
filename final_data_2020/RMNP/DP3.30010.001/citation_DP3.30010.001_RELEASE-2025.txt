@@ -1,0 +1,11 @@
+@misc{https://doi.org/10.48443/gdgn-3r69,
+  doi = {10.48443/GDGN-3R69},
+  url = {https://data.neonscience.org/data-products/DP3.30010.001/RELEASE-2025},
+  author = {{National Ecological Observatory Network (NEON)}},
+  keywords = {photographs, camera, airborne, aerial, remote sensing, mosaic, high resolution, imagery, orthophoto, orthoimagery, red green blue (RGB), GeoTIFF, biodiversity},
+  language = {en},
+  title = {High-resolution orthorectified camera imagery mosaic (DP3.30010.001)},
+  publisher = {National Ecological Observatory Network (NEON)},
+  year = {2025}
+}
+

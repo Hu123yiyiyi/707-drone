@@ -1,0 +1,4 @@
+Error running exp: 2 trial: 1
+boolean index did not match indexed array along dimension 0; dimension is 3 but corresponding boolean dimension is 4
+Error running exp: 2 trial: 1
+boolean index did not match indexed array along dimension 0; dimension is 3 but corresponding boolean dimension is 4

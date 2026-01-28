@@ -1,0 +1,4 @@
+Error running exp: 1 trial: 1
+object of type 'NoneType' has no len()
+Error running exp: 1 trial: 1
+Mask shape should match input. mask: [90, 64] input: [90, 4, 16, 16]
